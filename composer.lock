@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "11478baf729a06008b733a19dae7562f",
+    "content-hash": "d6c58f0fd329985026d93a1943e0c34d",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1925,6 +1925,61 @@
                 "issues": "http://drupal.org/project/key"
             },
             "published-time": "2026-11-03T06:20:41+00:00"
+        },
+        {
+            "name": "drupal/olivero",
+            "version": "2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/olivero.git",
+                "reference": "2.0.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/olivero-2.0.0.zip",
+                "reference": "2.0.0",
+                "shasum": "cbb318c92338ec1a271d0d9ae48593bc6e3a6197"
+            },
+            "require": {
+                "drupal/core": "^11.4 || ^12"
+            },
+            "type": "drupal-theme",
+            "extra": {
+                "drupal": {
+                    "version": "2.0.0",
+                    "datestamp": "1790030632",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "mherchel",
+                    "homepage": "https://www.drupal.org/user/118428"
+                },
+                {
+                    "name": "mtift",
+                    "homepage": "https://www.drupal.org/user/751908"
+                },
+                {
+                    "name": "proeung",
+                    "homepage": "https://www.drupal.org/user/1785940"
+                }
+            ],
+            "description": "A clean, accessible, and flexible Drupal front-end theme.",
+            "homepage": "https://www.drupal.org/project/olivero",
+            "support": {
+                "source": "https://git.drupalcode.org/project/olivero",
+                "issues": "https://www.drupal.org/project/issues/olivero",
+                "docs": "https://www.drupal.org/docs/develop/theming-drupal"
+            },
+            "published-time": "2026-09-21T22:43:32+00:00"
         },
         {
             "name": "drupal/real_aes",
