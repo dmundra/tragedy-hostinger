@@ -1,0 +1,29 @@
+<?php
+
+/**
+ * @file
+ * Install hooks for uninstall_body_fields.
+ */
+
+/**
+ * Implements hook_install().
+ *
+ * Uninstalls stale body field storage definitions reported as mismatched.
+ */
+function uninstall_body_fields_install() {
+  $repository = \Drupal::service('entity.last_installed_schema.repository');
+  $manager = \Drupal::entityDefinitionUpdateManager();
+
+  foreach (['node', 'block_content'] as $entity_type_id) {
+    $definitions = $repository->getLastInstalledFieldStorageDefinitions($entity_type_id);
+    if (isset($definitions['body'])) {
+      try {
+        $manager->uninstallFieldStorageDefinition($definitions['body']);
+        \Drupal::logger('uninstall_body_fields')->notice('Uninstalled @type.body.', ['@type' => $entity_type_id]);
+      }
+      catch (\Exception $e) {
+        \Drupal::logger('uninstall_body_fields')->error('Could not uninstall @type.body: @msg', ['@type' => $entity_type_id, '@msg' => $e->getMessage()]);
+      }
+    }
+  }
+}
