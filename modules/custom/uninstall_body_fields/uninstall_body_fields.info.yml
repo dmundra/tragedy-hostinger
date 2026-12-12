@@ -1,5 +1,0 @@
-name: 'Uninstall Body Fields'
-description: 'Uninstalls stale node.body and block_content.body field storage definitions on install.'
-type: module
-package: Custom
-core_version_requirement: ^10 || ^11
